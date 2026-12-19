@@ -4,11 +4,11 @@
 
 **Comunicación digital · Producto · IA aplicada**
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3200&pause=1600&color=6D7DFA&center=true&vCenter=true&width=620&lines=Contenido+que+conecta+con+las+personas;Tecnolog%C3%ADa+para+explorar+soluciones;Aprender%2C+construir+y+mejorar" alt="Contenido, tecnología y aprendizaje aplicado" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3200&pause=1600&color=679C31&center=true&vCenter=true&width=620&lines=Contenido+que+conecta+con+las+personas;Tecnolog%C3%ADa+para+explorar+soluciones;Aprender%2C+construir+y+mejorar" alt="Contenido, tecnología y aprendizaje aplicado" />
 
 Quito, Ecuador · Fundación CEPVVS
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-273A8B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ever-julian-arboleda-ardila) [![Portafolio](https://img.shields.io/badge/Ever_Content_Lab-6554C0?style=for-the-badge&logo=internet-explorer&logoColor=white)](https://evercontentlab.lovable.app/) [![TikTok](https://img.shields.io/badge/TikTok-25283D?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@ever.unpocodetodo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-252B23?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ever-julian-arboleda-ardila) [![Portafolio](https://img.shields.io/badge/Ever_Content_Lab-679C31?style=for-the-badge&logo=internet-explorer&logoColor=white)](https://evercontentlab.lovable.app/) [![TikTok](https://img.shields.io/badge/TikTok-252B23?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@ever.unpocodetodo)
 
 </div>
 
