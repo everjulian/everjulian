@@ -1,70 +1,48 @@
 <div align="center">
 
-# ¡Hola! Soy Ever Julian Arboleda Ardila 👋
+# ¡Hola! Soy Ever Julián Arboleda Ardila 👋
 
-### AI Product · Construyo. Valido. Mejoro.
+### Comunicación digital · Producto · IA aplicada
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=2E9EF7&center=true&vCenter=true&width=700&lines=Chatbots+que+conectan+organizaciones+con+comunidades+dif%C3%ADciles+de+alcanzar;Chatbot+Gripe+Aviar+%E2%80%94+publicado+en+la+Revista+AMEXBIO;AI+%26+Content+Strategist+en+CEPVVS;Construyendo+mi+propio+asistente+RAG" alt="Typing SVG" />
+Creo contenido y desarrollo proyectos digitales para explorar soluciones a necesidades reales.
 
-📍 Quito, Ecuador &nbsp;·&nbsp; 🎓 Universidad Iberoamericana del Ecuador &nbsp;·&nbsp; 💼 CEPVVS
+📍 Quito, Ecuador · Fundación CEPVVS
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ever-julian-arboleda-ardila)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@ever.unpocodetodo)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:everarboleda9@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ever-julian-arboleda-ardila) · [Ever Content Lab](https://evercontentlab.lovable.app/) · [TikTok](https://www.tiktok.com/@ever.unpocodetodo)
 
 </div>
-
-<br>
 
 ### 🚀 Sobre mí
 
-Construyo y valido soluciones de IA aplicadas a problemas reales, desde la identificación de una necesidad hasta el prototipo y su prueba en contexto. He trabajado especialmente en salud pública, explorando cómo la IA puede mejorar el acceso a información, el análisis de necesidades y la conexión entre organizaciones y comunidades.
+Trabajo en comunicación digital y proyectos tecnológicos en la Fundación CEPVVS. Investigo temas, propongo ideas y creo contenido educativo sobre VIH, salud sexual y derechos. También exploro herramientas de inteligencia artificial y automatización para apoyar estos procesos, con revisión humana.
 
-Mi enfoque está en combinar producto, IA y automatización, utilizando herramientas code y no-code para investigar, construir, probar e iterar soluciones que realmente generen valor.
+Mi formación en desarrollo de software y mi interés por producto me ayudan a convertir necesidades en prototipos y herramientas digitales. Utilizo IA como apoyo en investigación, construcción y pruebas, y busco documentar lo que aprendo.
 
-<br>
+Actualmente profundizo en **Growth Marketing, investigación de usuarios, analítica y experimentación**.
 
-### 🔭 En lo que estoy trabajando
+### 🔭 Proyectos destacados
 
-- 🐔 **Chatbot Gripe Aviar** — herramienta conversacional en Botpress para productores avícolas rurales en México ante brotes de H5N1 (Telegram + web). Publicado en la *Revista Mexicana de Bioseguridad* ([AMEXBIO](https://amexbio.org/revista), pp. 55–64), con benchmarking frente a GPT-4 y DeepSeek. Seleccionado para presentar en el **Simposio SIBB 2026** (UDEM, Monterrey).
-- 🤝 **Aliadoec** (CEPVVS) — asistente conversacional en Gemini 2.5 + Apps Script + Telegram, en fase de pruebas técnicas, para acercar información de salud a comunidades que los canales oficiales no alcanzan.
-- 🧠 **Asistente RAG propio** — Python + Supabase + Telegram, para entender a fondo cómo funcionan los modelos de lenguaje y las bases de conocimiento por dentro.
-- 🚀 **Despega AI** y **La Manada** — productos construidos durante Vibecoders League 2.0 (Platzi), incluyendo una automatización en Make que conecta leads en tiempo real.
-- ✍️ Automatización de la producción de contenido con **Make + Claude + Notion** en CEPVVS.
+- 🛡️ **[Ruta Protegida](https://github.com/everjulian/ruta-protegida)** — herramienta de orientación ante posible discriminación laboral relacionada con el VIH, desarrollada para CEPVVS. Definí el recorrido y las funcionalidades, construí el prototipo con apoyo de IA e incorporé Umami para observar interacciones. Ofrece orientación general y no sustituye la asesoría jurídica.
+- 📅 **CEPVVS Agenda** — sistema de agendamiento para facilitar el acceso a servicios de la Fundación. Participé en su definición y desarrollo con apoyo de IA; el sistema está en uso y continúa en revisión y mejora.
+- 🐔 **[Chatbot Gripe Aviar México](https://github.com/everjulian/chatbot-gripe-aviar-mx)** — proyecto de investigación y prototipo conversacional orientado a información preventiva para el sector avícola en México. Trabajé con fuentes oficiales, Botpress y evaluación en escenarios concretos. El proyecto fue documentado en la [Revista Mexicana de Bioseguridad](https://amexbio.org/revista/).
 
-<br>
+### 🧪 Aprendizaje y experimentos
 
-### 🛠️ Herramientas y stack
+- 🎙️ **[Lecta](https://github.com/everjulian/Lecta)** — proyecto de captura y transcripción de clases o reuniones, actualmente en pausa. Lo utilicé para explorar producto, desarrollo y herramientas de IA.
+- 🔌 **[API de citas médicas](https://github.com/everjulian/citas)** — ejercicio técnico documentado con Spring Boot, API REST y base de datos H2 en memoria. Es un proyecto independiente de CEPVVS Agenda.
+- 🗺️ **GomiGuide** — diseñé un proceso de recopilación y organización de información para un mapa digital, con Google Apps Script y apoyo de IA; también revisé ubicaciones y redacté textos para los lugares.
+- ✍️ **Contenido y automatización en CEPVVS** — he probado flujos con Make y Notion, y he ajustado el proceso para mantener revisión humana y adaptar los mensajes al contexto.
 
-**IA / LLMs**
+### 🛠️ Herramientas que utilizo y exploro
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![GPT-4](https://img.shields.io/badge/GPT--4-412991?style=for-the-badge&logo=openai&logoColor=white)
+**IA y contenido:** ChatGPT, Claude, Gemini y Botpress.  
+**Automatización y producto:** Make, n8n, Notion, Jira y Lovable.  
+**Desarrollo y medición:** JavaScript, Python, Google Apps Script, APIs, Supabase, Git y Umami.
 
-**Automatización & no-code**
+Las herramientas reflejan experiencias y prácticas de distinto alcance; continúo aprendiendo y profundizando en ellas.
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
-![Botpress](https://img.shields.io/badge/Botpress-000000?style=for-the-badge&logo=botpress&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Apps%20Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
+### 💬 Conectemos
 
-**Desarrollo & datos**
+Me interesa conversar sobre contenido educativo, tecnología, producto e innovación social en Latinoamérica.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-
-<br>
-
-### 💬 Abierto a conversar sobre
-
-Roles, becas y colaboraciones en **Health-Tech, EdTech, gobierno e innovación social** en LATAM. Si tu organización necesita llegar mejor a una audiencia difícil de alcanzar, conversemos.
-
-<div align="center">
-
-*"No se trata de subirte a la tendencia porque todos lo están haciendo. Se trata de entender en qué momento estás tú, y si de verdad ese es tu siguiente paso."*
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/ever-julian-arboleda-ardila) · [Ever Content Lab](https://evercontentlab.lovable.app/) · [TikTok](https://www.tiktok.com/@ever.unpocodetodo)
